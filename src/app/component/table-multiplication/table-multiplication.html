@@ -1,0 +1,15 @@
+<div>
+    <ul>
+    <li>Table de : {{ n() }}</li> 
+    <li><pre>---------</pre></li>
+    @for (i of this.tableau; track i) {
+        <li>
+            <span>{{ n() }}</span>
+            <span>&nbsp;&nbsp;x </span>
+            <span>{{ i }}</span>
+            <span> = </span>
+            <span>{{ n() * i }}</span>
+        </li>
+    }
+    </ul>
+</div>
